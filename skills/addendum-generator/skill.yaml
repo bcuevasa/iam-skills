@@ -1,0 +1,9 @@
+name: addendum-generator
+version: 1.0.0
+title: Generador y Revisor de Addendums SAPUI5
+status: stable
+tags:
+  - sapui5
+  - addendum
+  - generator
+  - code-generation
